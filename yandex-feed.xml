@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2025-09-30 12:00">
+<shop>
+<name>Gold Dragon Tattoo</name>
+<company>Gold Dragon</company>
+<url>https://golddragontattoo.ru</url>
+
+<currencies>
+<currency id="RUB" rate="1"/>
+</currencies>
+
+<categories>
+<category id="1">Татуировки</category>
+</categories>
+
+<sets>
+<set id="tattoo-oktyabrsky">
+<name>Татуировки в Октябрьском</name>
+<url>https://golddragontattoo.ru</url>
+</set>
+</sets>
+
+<offers>
+<offer id="1" available="true">
+<name>Gold Dragon - Татуировки в Октябрьском</name>
+<url>https://golddragontattoo.ru/tproduct/827530441632-tatuirovki-v-oktyabrskom</url>
+<price>6000</price>
+<currencyId>RUB</currencyId>
+<categoryId>1</categoryId>
+<set-ids>tattoo-oktyabrsky</set-ids>
+<picture>https://static.tildacdn.com/stor3465-3066-4136-b831-373231376534/73704744.jpg</picture>
+<description>Татуировки в Октябрьском от студии Gold Dragon. Профессиональные мастера с опытом более 10 лет, индивидуальные эскизы, реализм, цветные и чёрно-серые работы, перекрытие старых татуировок.</description>
+
+<param name="рейтинг">5.0</param>
+<param name="число отзывов">52</param>
+<param name="годы опыта">10</param>
+<param name="регион">Октябрьский</param>
+<param name="конверсия">20</param>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
